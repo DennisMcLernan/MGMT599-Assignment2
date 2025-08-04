@@ -1,0 +1,7 @@
+Assignment 2 Team Ownership
+
+Data Setup: Maria Del Rocio Arroyo
+Pipeline: Joon Chua
+ML Model: Grace Bosma
+DIVE-Dive Journey: Dennis McLernan
+DIVE-Action Plan: Prasanti Dutta Bora
